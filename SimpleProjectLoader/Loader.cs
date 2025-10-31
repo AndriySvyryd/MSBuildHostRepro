@@ -1,5 +1,4 @@
-﻿using Microsoft.Build.Locator;
-using Microsoft.CodeAnalysis.MSBuild;
+﻿using Microsoft.CodeAnalysis.MSBuild;
 
 namespace SimpleProjectLoader
 {
@@ -11,17 +10,6 @@ namespace SimpleProjectLoader
             {
                 Console.WriteLine("MSBuildWorkspace Loading Demo");
                 Console.WriteLine("==================================");
-
-                // Register MSBuild defaults if not already registered
-                if (!MSBuildLocator.IsRegistered)
-                {
-                    Console.WriteLine("Registering MSBuild defaults...");
-                    MSBuildLocator.RegisterDefaults();
-                }
-                else
-                {
-                    Console.WriteLine("MSBuild is already registered.");
-                }
 
                 Console.WriteLine($"Current directory: {Environment.CurrentDirectory}");
                 Console.WriteLine($"Loading project: {path}");
